@@ -9,7 +9,7 @@
     // 1. LOADER SCREEN
     // ========================================
     $(window).on('load', function () {
-        // Masquer le loader après le chargement - TEMPS RÉDUIT pour test
+        // Masquer le loader après le chargement - TEMPS OPTIMISÉ
         setTimeout(function () {
             $('#loader').addClass('hidden');
             // S'assurer que le body est scrollable
@@ -21,7 +21,7 @@
             });
             // Activate reveal-delay elements (pillar cards)
             $('.reveal-delay-1, .reveal-delay-2, .reveal-delay-3').addClass('active');
-        }, 500); // Réduit de 2500ms à 500ms
+        }, 800); // Temps optimal pour loader rapide mais visible
     });
 
     // ========================================
