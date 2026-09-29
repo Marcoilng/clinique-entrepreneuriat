@@ -1,0 +1,15 @@
+# ========================================
+# SECURITY POLICY
+# ========================================
+Contact: mailto:lacliniquedelentrepreneuriat@gmail.com
+Expires: 2025-12-31T23:59:59.000Z
+Preferred-Languages: fr, en
+Canonical: https://laclinique-entrepreneuriat.com/.well-known/security.txt
+Policy: https://laclinique-entrepreneuriat.com/
+Acknowledgments: https://laclinique-entrepreneuriat.com/
+
+# Security Policy
+# - Nous prenons la sécurité au sérieux
+# - Signalez les vulnérabilités de manière responsable
+# - Ne compromettez pas les données des utilisateurs
+# - Donnez-nous du temps pour corriger avant divulgation
