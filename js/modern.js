@@ -61,6 +61,20 @@
         $(this).attr('aria-expanded', !expanded);
     });
 
+    // Mobile dropdown toggles
+    $('.mobile-dropdown-toggle').on('click', function() {
+        const $content = $(this).next('.mobile-dropdown-content');
+        const $icon = $(this).find('i');
+        
+        // Close other dropdowns
+        $('.mobile-dropdown-content').not($content).removeClass('show');
+        $('.mobile-dropdown-toggle').not(this).removeClass('active');
+        
+        // Toggle current dropdown
+        $content.toggleClass('show');
+        $(this).toggleClass('active');
+    });
+
     // ========================================
     // 6. CUSTOM CURSOR
     // ========================================

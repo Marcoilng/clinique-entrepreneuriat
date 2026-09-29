@@ -98,6 +98,7 @@
         .nav-link {
             position: relative;
             padding: 0.5rem 0;
+            white-space: nowrap;
         }
 
         .nav-link::after {
@@ -114,6 +115,51 @@
         .nav-link:hover::after,
         .nav-link.active::after {
             width: 100%;
+        }
+
+        /* Mobile dropdown styles */
+        .mobile-dropdown-toggle i {
+            transition: transform 0.3s ease;
+        }
+
+        .mobile-dropdown-toggle.active i {
+            transform: rotate(180deg);
+        }
+
+        .mobile-dropdown-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, opacity 0.3s ease;
+            opacity: 0;
+        }
+
+        .mobile-dropdown-content.show {
+            max-height: 200px;
+            opacity: 1;
+        }
+
+        /* Prevent logo overflow on smaller screens */
+        @media (max-width: 1280px) {
+            .nav-modern .font-heading {
+                font-size: 0.875rem !important;
+            }
+        }
+
+        @media (max-width: 1024px) {
+            .nav-modern .font-heading {
+                font-size: 0.75rem !important;
+            }
+        }
+
+        /* Tablet navigation adjustment */
+        @media (min-width: 1024px) and (max-width: 1279px) {
+            .nav-modern nav {
+                gap: 1rem;
+            }
+            
+            .nav-modern .nav-link {
+                font-size: 0.875rem;
+            }
         }
 
         .hero-initiator {
