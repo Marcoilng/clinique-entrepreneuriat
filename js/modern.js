@@ -53,27 +53,43 @@
     });
 
     // ========================================
-    // 5. MOBILE MENU TOGGLE
+    // 5. NAVIGATION MOBILE — ACCESSIBLE & ROBUSTE
     // ========================================
-    $('#mobile-menu-btn').on('click', function () {
-        $('#mobile-menu').toggleClass('hidden');
-        const expanded = $(this).attr('aria-expanded') === 'true';
-        $(this).attr('aria-expanded', !expanded);
-    });
+    const menuButton = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
 
-    // Mobile dropdown toggles
-    $('.mobile-dropdown-toggle').on('click', function() {
-        const $content = $(this).next('.mobile-dropdown-content');
-        const $icon = $(this).find('i');
-        
-        // Close other dropdowns
-        $('.mobile-dropdown-content').not($content).removeClass('show');
-        $('.mobile-dropdown-toggle').not(this).removeClass('active');
-        
-        // Toggle current dropdown
-        $content.toggleClass('show');
-        $(this).toggleClass('active');
-    });
+    if (menuButton && mobileMenu) {
+        const closeMenu = () => {
+            mobileMenu.hidden = true;
+            mobileMenu.setAttribute('aria-hidden', 'true');
+            menuButton.setAttribute('aria-expanded', 'false');
+            menuButton.setAttribute('aria-label', 'Ouvrir le menu');
+            document.body.classList.remove('ce-menu-open');
+        };
+        const openMenu = () => {
+            mobileMenu.hidden = false;
+            mobileMenu.setAttribute('aria-hidden', 'false');
+            menuButton.setAttribute('aria-expanded', 'true');
+            menuButton.setAttribute('aria-label', 'Fermer le menu');
+            document.body.classList.add('ce-menu-open');
+        };
+
+        menuButton.addEventListener('click', () => {
+            menuButton.getAttribute('aria-expanded') === 'true' ? closeMenu() : openMenu();
+        });
+        mobileMenu.querySelectorAll('[data-menu-close], nav a').forEach((item) => {
+            item.addEventListener('click', closeMenu);
+        });
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && !mobileMenu.hidden) {
+                closeMenu();
+                menuButton.focus();
+            }
+        });
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 960) closeMenu();
+        });
+    }
 
     // ========================================
     // 6. CUSTOM CURSOR
