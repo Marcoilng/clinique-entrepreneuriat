@@ -231,3 +231,9 @@ body:has(.event-card) .glass-card p{color:var(--ce-muted)!important}
  .hero-initiator>.relative.z-10{padding-top:110px!important}
  .hero-initiator .profile-wrapper img{height:380px!important}
 }
+
+.btn-outline-editorial{display:inline-flex;align-items:center;justify-content:center;padding:14px 21px;border:1px solid var(--ce-forest);color:var(--ce-forest);background:transparent;border-radius:2px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.btn-outline-editorial:hover{background:var(--ce-forest);color:#fff}
+.hero-initiator .btn-gradient{display:inline-flex;align-items:center}
+.hero-initiator .profile-wrapper{position:relative;max-width:430px}
+.hero-initiator .profile-wrapper:after{content:"";position:absolute;right:-14px;bottom:-14px;width:45%;height:45%;border-right:2px solid var(--ce-ochre);border-bottom:2px solid var(--ce-ochre);z-index:-1}
