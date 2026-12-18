@@ -305,7 +305,7 @@ body.ce-menu-open{overflow:hidden}
 .ce-hero__secondary:hover{color:var(--ce-accent)!important;border-color:var(--ce-accent)}
 .ce-hero__signature{display:flex;align-items:center;gap:14px;margin-top:66px;color:var(--ce-muted);font:600 10px/1.5 var(--ce-sans);letter-spacing:.02em}
 .ce-hero__signature-line{width:42px;height:1px;background:var(--ce-accent)}
-.ce-hero__visual{position:relative;min-height:660px;margin:0 - clamp(0px,0vw,0px) 0 0;isolation:isolate;background:#d7dcd4}
+.ce-hero__visual{position:relative;min-height:660px;margin:0;isolation:isolate;background:#d7dcd4}
 .ce-hero__photo{position:absolute;inset:0;overflow:hidden}
 .ce-hero__photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,31,29,.04) 35%,rgba(8,31,29,.5) 100%)}
 .ce-hero__photo img{width:100%;height:100%;display:block;object-fit:cover;object-position:center}
