@@ -1862,70 +1862,35 @@
     </header>
 
     <!-- 1. HERO SECTION MODERNISÉE -->
-    <section id="accueil" class="relative min-h-screen flex items-center hero-gradient parallax"
-        aria-label="Section d'accueil">
-        <!-- Animated Background -->
-        <div class="hero-bg">
-            <div class="hero-gradient"></div>
-            <div class="hero-particles">
-                <div class="particle"></div>
-                <div class="particle"></div>
-                <div class="particle"></div>
-                <div class="particle"></div>
-                <div class="particle"></div>
-                <div class="particle"></div>
-                <div class="particle"></div>
-                <div class="particle"></div>
-                <div class="particle"></div>
-                <div class="particle"></div>
-            </div>
-            <div class="floating-shape floating-shape-1"></div>
-            <div class="floating-shape floating-shape-2"></div>
-            <div class="floating-shape floating-shape-3"></div>
-        </div>
-
-        <div class="relative z-10 max-w-7xl mx-auto px-4 py-32 w-full">
-            <div class="text-center text-white">
-                <p
-                    class="text-clinique-gold font-heading font-bold tracking-[0.3em] uppercase text-sm mb-6 reveal animate__animated animate__fadeInDown italic">
-                    Élite • Stratégie • Impact
-                </p>
-                <h1 class="hero-title font-serif text-white mb-6 reveal animate__animated animate__fadeInUp">
-                    Former les Leaders <br>
-                    <span class="text-clinique-gold italic">de Demain</span>
-                </h1>
-                <p
-                    class="text-lg md:text-2xl text-white/80 font-heading font-light tracking-wide mb-8 reveal animate__animated animate__fadeInUp animate__delay-1">
-                    Former. Structurer. Accélérer. Transformer durablement.
-                </p>
-                <p
-                    class="text-lg md:text-xl text-white/90 max-w-3xl mx-auto mb-8 reveal animate__animated animate__fadeInUp animate__delay-2">
-                    Une <strong class="text-clinique-gold">Université de l’Entrepreneuriat</strong> et un écosystème
-                    stratégique dédié à la transformation de la jeunesse, des entreprises et des institutions en
-                    véritables moteurs de développement économique.
-                </p>
-                <blockquote
-                    class="text-2xl md:text-3xl font-serif italic text-white/90 mb-12 max-w-3xl mx-auto reveal animate__animated animate__fadeInUp animate__delay-3 border-l-4 border-clinique-gold pl-8 leading-relaxed glass-dark p-8 rounded-r-3xl">
-                    "Nous ne transmettons pas seulement des compétences.<br>
-                    <span class="text-clinique-gold">Nous forgeons des destins d'entrepreneurs."</span>
-                </blockquote>
-                <div
-                    class="flex flex-col sm:flex-row gap-4 justify-center reveal animate__animated animate__fadeInUp animate__delay-4">
-                    <a href="#programmes"
-                        class="btn-gradient text-white font-bold py-4 px-8 rounded-full inline-block text-lg hover:scale-105 transition-transform"
-                        role="button" aria-label="Découvrir nos programmes">Découvrir nos programmes</a>
-                    <a href="#contact"
-                        class="glass text-white font-bold py-4 px-8 rounded-full inline-block text-lg hover:bg-white/20 transition-all"
-                        role="button" aria-label="Devenir partenaire">Devenir partenaire</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Scroll Indicator -->
-        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce" aria-hidden="true">
-            <i class="fas fa-chevron-down text-white text-2xl"></i>
-        </div>
-    </section>
+    <section id="accueil" class="ce-home-hero" aria-label="Accueil — La Clinique de l’Entrepreneuriat">
+  <div class="ce-home-hero__inner">
+    <div class="ce-home-hero__copy">
+      <p class="ce-eyebrow"><span></span> Université de l’Entrepreneuriat · RDC</p>
+      <h1>Les idées ont du potentiel. <em>Construisons leur avenir.</em></h1>
+      <p class="ce-home-hero__lead">Nous formons, structurons et accompagnons celles et ceux qui entreprennent, pour faire émerger des projets solides et des entreprises durables en République démocratique du Congo et en Afrique.</p>
+      <div class="ce-home-hero__actions">
+        <a class="ce-button ce-button--primary" href="#programmes">Explorer nos programmes <span aria-hidden="true">↗</span></a>
+        <a class="ce-button ce-button--text" href="#doctrine">Découvrir notre approche <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="ce-home-hero__principles" aria-label="Nos domaines d’action">
+        <div><b>01</b><span>Former</span></div>
+        <div><b>02</b><span>Structurer</span></div>
+        <div><b>03</b><span>Accélérer</span></div>
+      </div>
+    </div>
+    <div class="ce-home-hero__visual">
+      <div class="ce-home-hero__image-main">
+        <img src="img/clinique14.jpg" alt="Activités de formation et d’accompagnement à la Clinique de l’Entrepreneuriat" fetchpriority="high" decoding="async">
+      </div>
+      <div class="ce-home-hero__image-detail">
+        <img src="img/clinique2.jpg" alt="Atelier pratique autour de l’entrepreneuriat" loading="lazy" decoding="async">
+      </div>
+      <div class="ce-home-hero__caption"><span>La transformation commence par l’action.</span><b>RDC <i>·</i> Afrique</b></div>
+      <div class="ce-home-hero__index" aria-hidden="true">01 <span>/</span> 03</div>
+    </div>
+  </div>
+  <a class="ce-home-hero__scroll" href="#positionnement" aria-label="Découvrir la suite de la page"><span></span> Faire défiler</a>
+</section>
 
     <!-- 2. SECTION POSITIONNEMENT -->
     <section id="positionnement" class="py-24 bg-white reveal dark:bg-gray-900">
