@@ -1,0 +1,62 @@
+/* La Clinique de l'Entrepreneuriat — Editorial Light Design System
+   Scoped, progressive visual layer. Existing content and application logic remain intact. */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{
+ --ce-forest:#103F3B;--ce-night:#0A2928;--ce-ivory:#F5F1E8;--ce-white:#fff;
+ --ce-ochre:#D99A45;--ce-ink:#263330;--ce-muted:#68736f;--ce-line:#e6e8e2;
+ --ce-shadow:0 18px 50px rgba(16,63,59,.08);--ce-radius:5px;
+ --clinique-blue:var(--ce-forest);--clinique-orange:var(--ce-ochre);
+ --clinique-light:var(--ce-ivory);--clinique-gold:var(--ce-ochre);
+}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{font-family:'DM Sans',Inter,Arial,sans-serif!important;color:var(--ce-ink)!important;background:var(--ce-white)!important;line-height:1.7;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,.font-serif,.font-heading{font-family:'Playfair Display',Georgia,serif!important;letter-spacing:-.025em}
+h1{line-height:1.06!important;letter-spacing:-.04em!important}
+h2{line-height:1.15!important}
+p{color:inherit}
+a{transition:color .2s ease,background-color .2s ease,border-color .2s ease,transform .2s ease}
+img{max-width:100%}
+::selection{background:var(--ce-forest);color:#fff}
+#main-header,.navbar,.site-header{background:rgba(255,255,255,.96)!important;border-bottom:1px solid var(--ce-line)!important;box-shadow:0 5px 24px rgba(10,41,40,.035)!important;backdrop-filter:blur(14px)}
+#main-header{position:sticky!important;top:0;z-index:1000}
+#main-header.scrolled,.navbar.position-fixed{background:rgba(255,255,255,.97)!important}
+#main-header a,.navbar .nav-link{color:var(--ce-forest)!important}
+#main-header a:hover,.navbar .nav-link:hover{color:var(--ce-ochre)!important}
+.nav-link{font-weight:600!important;font-size:.88rem!important;letter-spacing:.015em}
+button,.btn,.btn-gradient,.btn-gold,.btn-primary{border-radius:var(--ce-radius)!important;box-shadow:none!important;text-transform:none;letter-spacing:.01em;font-weight:700!important}
+.btn-gradient,.btn-primary{background:var(--ce-forest)!important;color:#fff!important;border:1px solid var(--ce-forest)!important}
+.btn-gold{background:var(--ce-ochre)!important;color:var(--ce-night)!important;border:1px solid var(--ce-ochre)!important}
+.btn-gradient:hover,.btn-primary:hover{background:var(--ce-night)!important;transform:translateY(-2px)}
+section{scroll-margin-top:90px}
+section.bg-clinique-light,.bg-clinique-light{background:var(--ce-ivory)!important}
+section.bg-clinique-blue,.bg-clinique-blue{background:var(--ce-forest)!important}
+.text-clinique-blue{color:var(--ce-forest)!important}
+.text-clinique-orange,.text-clinique-gold{color:var(--ce-ochre)!important}
+.bg-clinique-orange,.bg-clinique-gold{background:var(--ce-ochre)!important}
+[class*="hero-"]{isolation:isolate}
+.hero-blog,.hero-initiator{background:var(--ce-ivory)!important}
+.hero-blog:before,.hero-initiator:before{opacity:.22!important}
+.hero-content h1,.hero-initiator h1{max-width:900px}
+.section-title{font-weight:600!important}
+.card,.program-card,.blog-card,.interactive-card,.about-card,.service-item,.partner-item{border-radius:var(--ce-radius)!important;box-shadow:var(--ce-shadow)!important;border:1px solid var(--ce-line)!important;overflow:hidden}
+.program-card,.blog-card,.interactive-card,.about-card{background:#fff!important}
+input,textarea,select,.form-control{border:1px solid #d8ded8!important;border-radius:3px!important;background:#fff!important;box-shadow:none!important}
+input:focus,textarea:focus,select:focus,.form-control:focus{border-color:var(--ce-forest)!important;outline:3px solid rgba(16,63,59,.09)!important}
+footer,.footer-gradient{background:var(--ce-night)!important;background-image:none!important}
+footer a,.footer-gradient a{color:rgba(255,255,255,.78)!important}
+footer a:hover,.footer-gradient a:hover{color:var(--ce-ochre)!important}
+.footer{animation:none!important;background-image:none!important}
+#scroll-progress{background:var(--ce-ochre)!important}
+#loader,.page-loader{background:var(--ce-ivory)!important}
+.reveal,.fade-in-up,.stagger-item{transition-duration:.55s!important}
+.animate__animated,.animate-float,.animate-icon-pulse,.animate-bounce,.animate-swing{animation-duration:.01ms!important;animation-iteration-count:1!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+@media(max-width:767px){
+ body{font-size:15px}
+ h1{font-size:clamp(2.35rem,10vw,3.5rem)!important}
+ h2{font-size:clamp(1.8rem,7vw,2.5rem)!important}
+ section{padding-top:3.5rem!important;padding-bottom:3.5rem!important}
+ #main-header{padding-left:1rem;padding-right:1rem}
+ .hero-blog,.hero-initiator{padding-top:6rem!important}
+ .back-to-top{right:16px!important;bottom:16px!important}
+}
